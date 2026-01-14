@@ -1,0 +1,32 @@
+body {
+  transition: 1s;
+}
+
+.stopwatch-box {
+  width: 100%;
+  max-width: 350px;
+  background: white;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.time {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+button {
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+body.dark {
+  background: #121212;
+  color: white;
+}
+
+body.dark .stopwatch-box {
+  background: #1f1f1f;
+}
